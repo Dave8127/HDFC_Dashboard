@@ -15,16 +15,16 @@ It helps bank managers answer questions like:
 ## 🖼️ Dashboard Screenshots
 
 ### Page 1: Executive Overview
-![S1](Screenshots/Page%201.png)
+![S1](Screenshots/Executive%20Overview.png)
 
 ### Page 2: Deposit Target vs Actual
-![S2](Screenshots/Page%202.png)
+![S2](Screenshots/Deposit%20Target%20VS%20Actual.png)
 
 ### Page 3: Transaction Analysis
-![S3](Screenshots/Page%203.png)
+![S3](Screenshots/Transaction%20Analysis.png)
 
 ### Page 4: Loan Repayments
-![S4](Screenshots/Page%204.png)
+![S4](Screenshots/Loan%20Repayment.png)
 ---
 
 ## 🎥 Video Walkthrough
